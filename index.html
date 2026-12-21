@@ -1,12 +1,294 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>내 GitHub Pages</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f6">
+  <meta name="description" content="AWS 클라우드 엔지니어·DevOps 엔지니어를 지향하는 주니어 개발자 포트폴리오. 애플리케이션 개발 경험을 바탕으로 안정적인 인프라와 자동화된 운영을 학습하고 있습니다.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cloud-minded Developer | Portfolio">
+  <meta property="og:description" content="애플리케이션을 이해하고, 운영을 설계하는 클라우드 엔지니어 지망생">
+  <title>Cloud-minded Developer — Portfolio</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/0builddotdev/[email protected]/dist/css/kit.min.css">
+  <style>
+    @font-face{font-family:Pretendard;src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+    @font-face{font-family:Pretendard;src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Medium.woff2') format('woff2');font-weight:500;font-display:swap}
+    @font-face{font-family:Pretendard;src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-SemiBold.woff2') format('woff2');font-weight:600;font-display:swap}
+    @font-face{font-family:Pretendard;src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Bold.woff2') format('woff2');font-weight:700;font-display:swap}
+    @font-face{font-family:Paperlogy;src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-4Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+    @font-face{font-family:Paperlogy;src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2') format('woff2');font-weight:600;font-display:swap}
+    @font-face{font-family:Paperlogy;src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-7Bold.woff2') format('woff2');font-weight:700;font-display:swap}
+    :root{color-scheme:light;--ink:#202b2a;--muted:#5b6865;--line:#e1e7e3;--paper:#f7f8f6;--surface:#fff;--teal:#087e75;--teal-dark:#075c56;--teal-soft:#e5f3ef;--amber:#b76a16;--amber-soft:#fff2df;--max:1120px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+    a{color:inherit}
+    a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:4px;border-radius:4px}
+    .skip-link{position:absolute;left:1rem;top:-5rem;background:#fff;padding:.7rem 1rem;z-index:20;border:2px solid var(--teal)}
+    .skip-link:focus{top:1rem}
+    .wrap{width:min(calc(100% - 48px),var(--max));margin-inline:auto}
+    .site-header{position:sticky;top:0;z-index:10;background:rgba(247,248,246,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(225,231,227,.9)}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font-family:Paperlogy,Pretendard,sans-serif;font-weight:700;text-decoration:none;letter-spacing:-.04em;font-size:1.05rem}
+    .brand-mark{display:inline-grid;place-items:center;width:30px;height:30px;margin-right:9px;border-radius:9px;background:var(--teal);color:#fff;font-size:.82rem}
+    .nav-links{display:flex;align-items:center;gap:27px}
+    .nav-links a{font-size:.9rem;color:var(--muted);text-decoration:none;font-weight:600}
+    .nav-links a:hover{color:var(--teal-dark)}
+    .nav-cta{padding:9px 15px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)!important}
+    .hero{padding:104px 0 86px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(260px,.7fr);align-items:center;gap:70px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--teal-dark);font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+    .status-dot{width:8px;height:8px;background:#1a9a76;border-radius:50%;box-shadow:0 0 0 4px #dff2e9}
+    h1,h2,h3,p{margin-top:0}
+    h1{font-family:Paperlogy,Pretendard,sans-serif;font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.15;letter-spacing:-.065em;margin:22px 0 22px;font-weight:700}
+    h1 .accent{color:var(--teal)}
+    .hero-copy{max-width:650px;color:var(--muted);font-size:1.12rem;line-height:1.9;margin-bottom:30px}
+    .hero-copy strong{color:var(--ink);font-weight:600}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 19px;border-radius:9px;font-weight:700;text-decoration:none;transition:transform .18s ease,background .18s ease}
+    .button:hover{transform:translateY(-2px)}
+    .button-primary{background:var(--teal);color:#fff;border:1px solid var(--teal)}
+    .button-primary:hover{background:var(--teal-dark)}
+    .button-secondary{background:#fff;border:1px solid var(--line);color:var(--ink)}
+    .hero-note{margin-top:18px;font-size:.84rem;color:#68736f}
+    .terminal{position:relative;background:#172522;color:#e7f1ec;border-radius:18px;padding:25px;box-shadow:0 24px 60px rgba(24,55,47,.15);transform:rotate(1.5deg)}
+    .terminal:before{content:"";position:absolute;inset:-12px 12px 12px -12px;border:1px solid #c9ddd5;border-radius:20px;z-index:-1}
+    .terminal-top{display:flex;gap:6px;padding-bottom:20px;border-bottom:1px solid #344640;margin-bottom:20px}
+    .terminal-top span{width:8px;height:8px;border-radius:50%;background:#71827a}
+    .terminal-label{font:500 .72rem Pretendard,sans-serif;color:#a9beb4;letter-spacing:.08em}
+    .terminal pre{margin:16px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;font:500 .85rem/2 Pretendard,monospace;color:#e7f1ec}
+    .terminal .key{color:#80d7c5}.terminal .value{color:#f1c27b}
+    .terminal-foot{margin-top:18px;padding-top:15px;border-top:1px solid #344640;color:#a9beb4;font-size:.75rem}
+    section{padding:82px 0}
+    .section-head{max-width:670px;margin-bottom:34px}
+    .section-kicker{font-size:.78rem;font-weight:700;letter-spacing:.12em;color:var(--teal);text-transform:uppercase;margin-bottom:10px}
+    h2{font-family:Paperlogy,Pretendard,sans-serif;font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.25;letter-spacing:-.045em;margin-bottom:13px}
+    .section-desc{color:var(--muted);font-size:1.02rem;margin-bottom:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:27px}
+    .panel h3{font-family:Paperlogy,Pretendard,sans-serif;font-size:1.12rem;margin-bottom:12px;letter-spacing:-.025em}
+    .panel p{color:var(--muted);margin-bottom:0}
+    .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+    .principle{padding:21px;background:#eef3ef;border-radius:12px}
+    .principle b{display:block;font-family:Paperlogy,sans-serif;font-size:1rem;margin-bottom:6px}
+    .principle span{font-size:.9rem;color:var(--muted)}
+    .skills-section{background:#eef2ef}
+    .skill-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .skill-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+    .skill-card h3{font-size:1rem;margin-bottom:15px}
+    .tags{display:flex;flex-wrap:wrap;gap:8px}
+    .tag{display:inline-flex;align-items:center;padding:7px 11px;border-radius:7px;background:#f0f3f1;color:#34413d;font-size:.86rem;font-weight:600}
+    .tag.primary{background:var(--teal-soft);color:var(--teal-dark)}
+    .tag.warm{background:var(--amber-soft);color:#87500f}
+    .skill-note{margin-top:18px;color:var(--muted);font-size:.88rem}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .project{display:flex;flex-direction:column;min-height:300px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px}
+    .project-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+    .project-type{font-size:.75rem;font-weight:700;letter-spacing:.08em;color:var(--teal);text-transform:uppercase}
+    .project-index{font:600 .8rem Pretendard;color:#88938e}
+    .project h3{font-family:Paperlogy,sans-serif;font-size:1.3rem;letter-spacing:-.035em;margin-bottom:10px}
+    .project p{color:var(--muted);font-size:.94rem}
+    .project ul{padding-left:19px;color:#4f5d58;font-size:.9rem;margin:0 0 20px}
+    .project li+li{margin-top:5px}
+    .project-links{display:flex;gap:16px;margin-top:auto;padding-top:17px;border-top:1px solid #edf0ee}
+    .project-links a{font-size:.86rem;font-weight:700;color:var(--teal-dark);text-decoration-thickness:1px;text-underline-offset:3px}
+    .learning{background:#172522;color:#eef5f1}
+    .learning .section-kicker{color:#8ad8c7}
+    .learning .section-desc{color:#b5c6be}
+    .learning-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:start}
+    .learning-list{list-style:none;padding:0;margin:0}
+    .learning-list li{display:grid;grid-template-columns:90px 1fr;gap:16px;padding:17px 0;border-bottom:1px solid #3a4a44}
+    .learning-list time{font-size:.8rem;color:#8ad8c7;font-weight:700}
+    .learning-list strong{display:block;font-size:.98rem;margin-bottom:3px}
+    .learning-list span{font-size:.87rem;color:#b5c6be}
+    .learning-aside{padding:25px;border:1px solid #40534b;border-radius:13px;background:#20332e}
+    .learning-aside h3{font-family:Paperlogy,sans-serif;font-size:1.2rem}
+    .learning-aside p{color:#c0d0c8;font-size:.93rem}
+    .learning-aside .tag{background:#304840;color:#d9eee6}
+    .contact{padding:86px 0}
+    .contact-box{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:38px;background:var(--teal-soft);border:1px solid #cce5dc;border-radius:16px}
+    .contact-box h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-bottom:8px}
+    .contact-box p{color:#42645c;margin:0}
+    footer{padding:25px 0 35px;border-top:1px solid var(--line);color:#68736f;font-size:.82rem}
+    .footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    @media(max-width:800px){.hero{padding:75px 0 65px}.hero-grid{grid-template-columns:1fr;gap:45px}.terminal{max-width:520px;width:100%;margin-inline:auto}.about-grid,.learning-grid{grid-template-columns:1fr}.principles{grid-template-columns:1fr}.projects{grid-template-columns:1fr}.contact-box{align-items:flex-start;flex-direction:column}}
+    @media(max-width:560px){.wrap{width:min(calc(100% - 36px),var(--max))}.nav{height:64px}.nav-links{gap:14px}.nav-links a{font-size:.82rem}.nav-links a:not(.nav-cta){display:none}.hero{padding:62px 0 55px}h1{font-size:clamp(2.45rem,12vw,3.5rem)}.hero-copy{font-size:1rem}.actions{align-items:stretch;flex-direction:column}.button{width:100%}section{padding:64px 0}.skill-groups{grid-template-columns:1fr}.panel,.skill-card,.project{padding:21px}.learning-list li{grid-template-columns:70px 1fr;gap:10px}.contact-box{padding:26px}.terminal{padding:20px}.footer-inner{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+  </style>
 </head>
 <body>
-    <h1>Hello</h1>
-    <h2>GitHub Pages!</h2>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="주요 메뉴">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">C</span>Cloud-minded</a>
+      <div class="nav-links">
+        <a href="#about">소개</a><a href="#skills">기술</a><a href="#projects">프로젝트</a><a class="nav-cta" href="#contact">연락하기 ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Junior Developer · Cloud &amp; DevOps</div>
+          <h1>코드를 이해하고,<br><span class="accent">운영을 설계하는</span><br>엔지니어를 향해.</h1>
+          <p class="hero-copy">안녕하세요. 애플리케이션 개발 경험을 바탕으로 <strong>AWS 클라우드 엔지니어와 DevOps·인프라 엔지니어</strong>를 목표로 성장하고 있습니다. 기능을 만드는 데서 멈추지 않고, 서비스가 안정적으로 배포되고 운영되는 과정까지 이해하는 개발자가 되고 싶습니다.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#projects">프로젝트 살펴보기 <span aria-hidden="true">↘</span></a>
+            <a class="button button-secondary" href="https://github.com/IrisDasio" target="_blank" rel="noopener noreferrer">GitHub 방문하기 <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="hero-note">주니어 개발자 · 실무 경험과 클라우드 학습을 연결하는 중</p>
+        </div>
+        <aside class="terminal" aria-label="엔지니어링 관심 분야를 표현한 코드 카드">
+          <div class="terminal-top" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="terminal-label">ENGINEERING PRINCIPLES / profile.yml</div>
+          <pre><span class="key">focus</span>:
+  - <span class="value">cloud infrastructure</span>
+  - <span class="value">reliable deployment</span>
+  - <span class="value">automation &amp; observability</span>
+
+<span class="key">approach</span>:
+  build: understand the application
+  operate: design for failure
+  improve: automate the repeatable</pre>
+          <div class="terminal-foot">LEARN · BUILD · OPERATE · IMPROVE</div>
+        </aside>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">01 / About</div>
+          <h2>개발의 다음 단계는<br>운영을 이해하는 것이라고 생각합니다.</h2>
+          <p class="section-desc">프론트엔드와 모바일 앱, 백엔드 연동을 경험하며 서비스가 동작하는 전체 흐름에 관심을 갖게 되었습니다.</p>
+        </div>
+        <div class="about-grid">
+          <article class="panel">
+            <h3>애플리케이션을 이해하는 개발자</h3>
+            <p>작은 개발 조직에서 기획과 요구사항 정리부터 UI/UX 설계, 프론트엔드 구현, API 연동과 배포까지 폭넓게 참여했습니다. Next.js와 Flutter 기반 프로젝트를 경험하며 클라이언트와 서버 사이의 연결, 공통 구조와 유지보수성을 고민했습니다.</p>
+          </article>
+          <article class="panel">
+            <h3>인프라와 자동화로 관심을 확장</h3>
+            <p>이제는 애플리케이션이 어떤 네트워크와 컴퓨팅 환경 위에서 동작하고, 장애를 어떻게 감지하며, 반복 작업을 어떻게 자동화할 수 있는지 학습하고 있습니다. AWS의 핵심 서비스와 컨테이너 기반 배포를 직접 구성하며 운영 관점을 넓히고 있습니다.</p>
+          </article>
+        </div>
+        <div class="principles" aria-label="업무를 대하는 세 가지 원칙">
+          <div class="principle"><b>Understand the system</b><span>기능뿐 아니라 요청이 흐르는 전체 구조를 파악합니다.</span></div>
+          <div class="principle"><b>Design for reliability</b><span>정상 동작만큼 장애와 예외 상황을 고려합니다.</span></div>
+          <div class="principle"><b>Automate the repeatable</b><span>반복되는 작업은 문서화하고 자동화할 방법을 찾습니다.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills-section" id="skills">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">02 / Skills</div>
+          <h2>기반을 넓히고 있는 기술 스택</h2>
+          <p class="section-desc">실제 프로젝트에서 사용한 개발 기술과 현재 학습 중인 클라우드·운영 기술을 구분해 정리했습니다.</p>
+        </div>
+        <div class="skill-groups">
+          <article class="skill-card">
+            <h3>Cloud &amp; Infrastructure <span class="tag warm">학습·실습</span></h3>
+            <div class="tags"><span class="tag primary">AWS</span><span class="tag primary">VPC</span><span class="tag primary">EC2</span><span class="tag primary">S3</span><span class="tag primary">RDS</span><span class="tag primary">IAM</span><span class="tag">Route 53</span><span class="tag">CloudFront</span><span class="tag">ALB</span></div>
+          </article>
+          <article class="skill-card">
+            <h3>DevOps &amp; Operations <span class="tag warm">학습·실습</span></h3>
+            <div class="tags"><span class="tag primary">Docker</span><span class="tag primary">Docker Compose</span><span class="tag">Linux</span><span class="tag">CI/CD concepts</span><span class="tag">Monitoring</span><span class="tag">Networking</span></div>
+          </article>
+          <article class="skill-card">
+            <h3>Application Development <span class="tag">프로젝트 경험</span></h3>
+            <div class="tags"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Spring Boot</span><span class="tag">REST API</span><span class="tag">GraphQL</span></div>
+          </article>
+          <article class="skill-card">
+            <h3>Collaboration &amp; Workflow</h3>
+            <div class="tags"><span class="tag">Git / GitHub</span><span class="tag">Notion</span><span class="tag">Figma</span><span class="tag">Requirements</span><span class="tag">Technical documentation</span></div>
+          </article>
+        </div>
+        <p class="skill-note">※ 기술 태그는 숙련도 순위가 아닙니다. 클라우드·DevOps 항목은 현재 학습 및 개인 실습 중심이며, 운영 환경에서의 숙련도를 의미하지 않습니다.</p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">03 / Selected Work</div>
+          <h2>만들어 본 경험, 확장하고 있는 관점</h2>
+          <p class="section-desc">애플리케이션 개발 프로젝트와 클라우드 아키텍처 실습을 통해 서비스의 안쪽과 바깥쪽을 함께 이해하려고 합니다.</p>
+        </div>
+        <div class="projects">
+          <article class="project">
+            <div class="project-top"><span class="project-type">Cloud Architecture · Study</span><span class="project-index">01</span></div>
+            <h3>AWS 웹 서비스 참조 아키텍처</h3>
+            <p>사용자 규모와 운영 요구사항에 따라 웹 서비스 인프라를 설계하고, AWS 관리형 서비스와 네트워크 경계를 학습한 아키텍처 실습입니다.</p>
+            <ul><li>VPC와 퍼블릭·프라이빗 서브넷, 가용 영역 구조 설계</li><li>Route 53, CloudFront, S3, ALB, 컴퓨팅·데이터 계층의 역할 정리</li><li>단일 사용자 규모와 확장 상황을 비교하며 설계 선택지 문서화</li></ul>
+            <div class="project-links"><a href="https://github.com/IrisDasio/261207_arch" target="_blank" rel="noopener noreferrer">저장소 보기 ↗</a></div>
+          </article>
+          <article class="project">
+            <div class="project-top"><span class="project-type">Backend · Docker</span><span class="project-index">02</span></div>
+            <h3>회의실·공유 장비 예약 시스템</h3>
+            <p>실제 운영 상황을 가정해 예약 충돌과 장비 상태, 승인 정책을 정의하고 API와 데이터 모델을 설계한 개인 프로젝트입니다.</p>
+            <ul><li>Java 21, Spring Boot, MySQL 기반 백엔드 구성</li><li>Docker Compose로 실행 환경 패키징</li><li>회의실 즉시 예약과 장비 관리자 승인 등 자원별 정책 구분</li></ul>
+            <div class="project-links"><a href="https://github.com/IrisDasio" target="_blank" rel="noopener noreferrer">GitHub에서 관련 작업 보기 ↗</a></div>
+          </article>
+          <article class="project">
+            <div class="project-top"><span class="project-type">Web · Mobile Application</span><span class="project-index">03</span></div>
+            <h3>웹·모바일 서비스 개발</h3>
+            <p>여행 동행 매칭, 여행사 예약, 배우와 기업 간 공고 연결 등 다양한 MVP 프로젝트에 참여하며 제품 개발의 전 과정을 경험했습니다.</p>
+            <ul><li>Next.js·Flutter 기반 클라이언트 개발 주도</li><li>공통 컴포넌트, Custom Hooks, Providers로 구조화</li><li>기존 GraphQL API를 REST API로 전환하는 과정 참여</li></ul>
+            <div class="project-links"><a href="https://github.com/IrisDasio" target="_blank" rel="noopener noreferrer">GitHub 프로필 ↗</a></div>
+          </article>
+          <article class="project">
+            <div class="project-top"><span class="project-type">Engineering Mindset</span><span class="project-index">04</span></div>
+            <h3>문제 해결과 기술 문서화</h3>
+            <p>반복되는 문제를 개인의 기억에 의존하지 않도록 트러블슈팅과 작업 흐름을 정리하고, 팀이 재사용할 수 있는 형태로 기록했습니다.</p>
+            <ul><li>요구사항과 도메인 흐름을 먼저 정리</li><li>문제 원인·해결 과정·재발 방지 내용을 문서화</li><li>유지보수성과 협업 비용을 고려해 공통 구조 개선</li></ul>
+            <div class="project-links"><a href="https://github.com/IrisDasio" target="_blank" rel="noopener noreferrer">GitHub 프로필 ↗</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="learning" id="learning">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">04 / Learning Path</div>
+          <h2>배운 것을 구성하고, 장애 상황으로 검증합니다.</h2>
+          <p class="section-desc">서비스를 배포하는 것에서 끝내지 않고, 운영 중 마주칠 수 있는 문제를 가정해 원인과 대응 방법을 학습합니다.</p>
+        </div>
+        <div class="learning-grid">
+          <ol class="learning-list">
+            <li><time>FOUNDATION</time><div><strong>네트워크와 AWS 기본 구조</strong><span>DNS, VPC, 서브넷, 라우팅, 보안 그룹, IAM 권한 모델</span></div></li>
+            <li><time>COMPUTE</time><div><strong>애플리케이션 실행 환경</strong><span>EC2, 컨테이너, Docker Compose, 로드 밸런싱과 확장</span></div></li>
+            <li><time>DATA</time><div><strong>데이터와 정적 콘텐츠 운영</strong><span>RDS, S3, CloudFront, 백업과 접근 제어</span></div></li>
+            <li><time>OPERATE</time><div><strong>장애 대응과 자동화</strong><span>헬스 체크, 로그·모니터링, 배포 자동화, 비용과 보안 고려</span></div></li>
+          </ol>
+          <aside class="learning-aside">
+            <h3>제가 중요하게 생각하는 질문</h3>
+            <p>“서버가 켜져 있는가?”에서 한 걸음 더 나아가 서비스 관점에서 정상인지 확인하고 싶습니다.</p>
+            <div class="tags"><span class="tag">어디서 실패했는가?</span><span class="tag">사용자는 영향받는가?</span><span class="tag">다시 발생하지 않게 할 수 있는가?</span></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="contact-box">
+          <div><div class="section-kicker">05 / Contact</div><h2>함께 배우고, 더 안정적인 서비스를 만듭니다.</h2><p>클라우드·DevOps·인프라 엔지니어로 성장할 기회를 찾고 있습니다.</p></div>
+          <a class="button button-primary" href="https://github.com/IrisDasio" target="_blank" rel="noopener noreferrer">GitHub로 연결하기 ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-inner"><span>© <span id="year">2026</span> Cloud-minded Developer. Built with care.</span><span>Designed with 0build · Fonts: Pretendard &amp; Paperlogy</span></div></footer>
+  <script>
+    document.getElementById('year').textContent = String(new Date().getFullYear());
+  </script>
 </body>
 </html>
