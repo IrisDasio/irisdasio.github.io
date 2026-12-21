@@ -3,122 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#f7f8f6" />
-  <meta name="description" content="AWS 클라우드 엔지니어·DevOps 엔지니어를 지향하는 주니어 개발자 포트폴리오." />
+  <meta name="theme-color" content="#070b0d" />
+  <meta name="description" content="Iris Dasio — Cloud Engineer, DevOps & Infrastructure. 애플리케이션 개발 경험을 바탕으로 안정적인 인프라와 운영을 설계합니다." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Cloud-minded Developer | Portfolio" />
-  <meta property="og:description" content="애플리케이션을 이해하고, 운영을 설계하는 클라우드 엔지니어 지망생" />
-  <title>Cloud-minded Developer — Portfolio</title>
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/0builddotdev/0build@0.8.15/dist/css/kit.min.css" />
-  <style>
-    @font-face{font-family:Pretendard;src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
-    @font-face{font-family:Pretendard;src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Medium.woff2') format('woff2');font-weight:500;font-display:swap}
-    @font-face{font-family:Pretendard;src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-SemiBold.woff2') format('woff2');font-weight:600;font-display:swap}
-    @font-face{font-family:Pretendard;src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Bold.woff2') format('woff2');font-weight:700;font-display:swap}
-    @font-face{font-family:Paperlogy;src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-4Regular.woff2') format('woff2');font-weight:400;font-display:swap}
-    @font-face{font-family:Paperlogy;src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2') format('woff2');font-weight:600;font-display:swap}
-    @font-face{font-family:Paperlogy;src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-7Bold.woff2') format('woff2');font-weight:700;font-display:swap}
-    :root{color-scheme:light;--ink:#202b2a;--muted:#5b6865;--line:#e1e7e3;--paper:#f7f8f6;--surface:#fff;--teal:#087e75;--teal-dark:#075c56;--teal-soft:#e5f3ef;--amber:#b76a16;--amber-soft:#fff2df;--max:1120px}
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth;scroll-padding-top:88px}
-    body{margin:0;background:var(--paper);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
-    a{color:inherit}
-    a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:4px;border-radius:4px}
-    .skip-link{position:absolute;left:1rem;top:-5rem;background:#fff;padding:.7rem 1rem;z-index:20;border:2px solid var(--teal)}
-    .skip-link:focus{top:1rem}
-    .wrap{width:min(calc(100% - 48px),var(--max));margin-inline:auto}
-    .site-header{position:sticky;top:0;z-index:10;background:rgba(247,248,246,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(225,231,227,.9)}
-    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .brand{font-family:Paperlogy,Pretendard,sans-serif;font-weight:700;text-decoration:none;letter-spacing:-.04em;font-size:1.05rem}
-    .brand-mark{display:inline-grid;place-items:center;width:30px;height:30px;margin-right:9px;border-radius:9px;background:var(--teal);color:#fff;font-size:.82rem}
-    .nav-links{display:flex;align-items:center;gap:27px}
-    .nav-links a{font-size:.9rem;color:var(--muted);text-decoration:none;font-weight:600}
-    .nav-links a:hover{color:var(--teal-dark)}
-    .nav-cta{padding:9px 15px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)!important}
-    .hero{padding:104px 0 86px;overflow:hidden}
-    .hero-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(260px,.7fr);align-items:center;gap:70px}
-    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--teal-dark);font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-    .status-dot{width:8px;height:8px;background:#1a9a76;border-radius:50%;box-shadow:0 0 0 4px #dff2e9}
-    h1,h2,h3,p{margin-top:0}
-    h1{font-family:Paperlogy,Pretendard,sans-serif;font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.15;letter-spacing:-.065em;margin:22px 0 22px;font-weight:700}
-    h1 .accent{color:var(--teal)}
-    .hero-copy{max-width:650px;color:var(--muted);font-size:1.12rem;line-height:1.9;margin-bottom:30px}
-    .hero-copy strong{color:var(--ink);font-weight:600}
-    .actions{display:flex;flex-wrap:wrap;gap:12px}
-    .button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 19px;border-radius:9px;font-weight:700;text-decoration:none;transition:transform .18s ease,background .18s ease}
-    .button:hover{transform:translateY(-2px)}
-    .button-primary{background:var(--teal);color:#fff;border:1px solid var(--teal)}
-    .button-primary:hover{background:var(--teal-dark)}
-    .button-secondary{background:#fff;border:1px solid var(--line);color:var(--ink)}
-    .hero-note{margin-top:18px;font-size:.84rem;color:#68736f}
-    .terminal{position:relative;background:#172522;color:#e7f1ec;border-radius:18px;padding:25px;box-shadow:0 24px 60px rgba(24,55,47,.15);transform:rotate(1.5deg)}
-    .terminal:before{content:"";position:absolute;inset:-12px 12px 12px -12px;border:1px solid #c9ddd5;border-radius:20px;z-index:-1}
-    .terminal-top{display:flex;gap:6px;padding-bottom:20px;border-bottom:1px solid #344640;margin-bottom:20px}
-    .terminal-top span{width:8px;height:8px;border-radius:50%;background:#71827a}
-    .terminal-label{font:500 .72rem Pretendard,sans-serif;color:#a9beb4;letter-spacing:.08em}
-    .terminal pre{margin:16px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;font:500 .85rem/2 Pretendard,monospace;color:#e7f1ec}
-    .terminal .key{color:#80d7c5}.terminal .value{color:#f1c27b}
-    .terminal-foot{margin-top:18px;padding-top:15px;border-top:1px solid #344640;color:#a9beb4;font-size:.75rem}
-    section{padding:82px 0}
-    .section-head{max-width:670px;margin-bottom:34px}
-    .section-kicker{font-size:.78rem;font-weight:700;letter-spacing:.12em;color:var(--teal);text-transform:uppercase;margin-bottom:10px}
-    h2{font-family:Paperlogy,Pretendard,sans-serif;font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.25;letter-spacing:-.045em;margin-bottom:13px}
-    .section-desc{color:var(--muted);font-size:1.02rem;margin-bottom:0}
-    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-    .panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:27px}
-    .panel h3{font-family:Paperlogy,Pretendard,sans-serif;font-size:1.12rem;margin-bottom:12px;letter-spacing:-.025em}
-    .panel p{color:var(--muted);margin-bottom:0}
-    .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
-    .principle{padding:21px;background:#eef3ef;border-radius:12px}
-    .principle b{display:block;font-family:Paperlogy,sans-serif;font-size:1rem;margin-bottom:6px}
-    .principle span{font-size:.9rem;color:var(--muted)}
-    .skills-section{background:#eef2ef}
-    .skill-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-    .skill-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
-    .skill-card h3{font-size:1rem;margin-bottom:15px}
-    .tags{display:flex;flex-wrap:wrap;gap:8px}
-    .tag{display:inline-flex;align-items:center;padding:7px 11px;border-radius:7px;background:#f0f3f1;color:#34413d;font-size:.86rem;font-weight:600}
-    .tag.primary{background:var(--teal-soft);color:var(--teal-dark)}
-    .tag.warm{background:var(--amber-soft);color:#87500f}
-    .skill-note{margin-top:18px;color:var(--muted);font-size:.88rem}
-    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-    .project{display:flex;flex-direction:column;min-height:300px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px}
-    .project-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
-    .project-type{font-size:.75rem;font-weight:700;letter-spacing:.08em;color:var(--teal);text-transform:uppercase}
-    .project-index{font:600 .8rem Pretendard;color:#88938e}
-    .project h3{font-family:Paperlogy,sans-serif;font-size:1.3rem;letter-spacing:-.035em;margin-bottom:10px}
-    .project p{color:var(--muted);font-size:.94rem}
-    .project ul{padding-left:19px;color:#4f5d58;font-size:.9rem;margin:0 0 20px}
-    .project li+li{margin-top:5px}
-    .project-links{display:flex;gap:16px;margin-top:auto;padding-top:17px;border-top:1px solid #edf0ee}
-    .project-links a{font-size:.86rem;font-weight:700;color:var(--teal-dark);text-decoration-thickness:1px;text-underline-offset:3px}
-    .learning{background:#172522;color:#eef5f1}
-    .learning .section-kicker{color:#8ad8c7}
-    .learning .section-desc{color:#b5c6be}
-    .learning-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:start}
-    .learning-list{list-style:none;padding:0;margin:0}
-    .learning-list li{display:grid;grid-template-columns:90px 1fr;gap:16px;padding:17px 0;border-bottom:1px solid #3a4a44}
-    .learning-list time{font-size:.8rem;color:#8ad8c7;font-weight:700}
-    .learning-list strong{display:block;font-size:.98rem;margin-bottom:3px}
-    .learning-list span{font-size:.87rem;color:#b5c6be}
-    .learning-aside{padding:25px;border:1px solid #40534b;border-radius:13px;background:#20332e}
-    .learning-aside h3{font-family:Paperlogy,sans-serif;font-size:1.2rem}
-    .learning-aside p{color:#c0d0c8;font-size:.93rem}
-    .learning-aside .tag{background:#304840;color:#d9eee6}
-    .contact{padding:86px 0}
-    .contact-box{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:38px;background:var(--teal-soft);border:1px solid #cce5dc;border-radius:16px}
-    .contact-box h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-bottom:8px}
-    .contact-box p{color:#42645c;margin:0}
-    footer{padding:25px 0 35px;border-top:1px solid var(--line);color:#68736f;font-size:.82rem}
-    .footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
-    @media(max-width:800px){.hero{padding:75px 0 65px}.hero-grid{grid-template-columns:1fr;gap:45px}.terminal{max-width:520px;width:100%;margin-inline:auto}.about-grid,.learning-grid{grid-template-columns:1fr}.principles{grid-template-columns:1fr}.projects{grid-template-columns:1fr}.contact-box{align-items:flex-start;flex-direction:column}}
-    @media(max-width:560px){.wrap{width:min(calc(100% - 36px),var(--max))}.nav{height:64px}.nav-links{gap:14px}.nav-links a{font-size:.82rem}.nav-links a:not(.nav-cta){display:none}.hero{padding:62px 0 55px}h1{font-size:clamp(2.45rem,12vw,3.5rem)}.hero-copy{font-size:1rem}.actions{align-items:stretch;flex-direction:column}.button{width:100%}section{padding:64px 0}.skill-groups{grid-template-columns:1fr}.panel,.skill-card,.project{padding:21px}.learning-list li{grid-template-columns:70px 1fr;gap:10px}.contact-box{padding:26px}.terminal{padding:20px}.footer-inner{flex-direction:column}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
-  </style>
+  <meta property="og:title" content="IRIS DASIO — From Code To Cloud" />
+  <meta property="og:description" content="Cloud Engineer · DevOps · Infrastructure. Learn, build, operate." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85" />
+  <meta name="color-scheme" content="dark" />
+  <title>IRIS DASIO — From Code To Cloud</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://esm.sh" />
 </head>
 <body>
-  <a class="skip-link" href="#main">본문 바로가기</a>
   <div id="root"></div>
   <script type="module" src="/src/main.tsx"></script>
 </body>
